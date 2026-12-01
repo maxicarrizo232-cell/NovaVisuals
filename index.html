@@ -165,6 +165,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .plan h3{font-size:21px; margin-bottom:8px; color:var(--navy);}
   .plan .desc{font-size:13.5px; color:#6b6b6b; margin-bottom:20px; line-height:1.55; font-weight:400;}
   .plan .price{font-size:36px; font-weight:800; color:var(--navy); margin-bottom:20px;}
+  .plan .price-old{
+    font-size:18px;
+    font-weight:600;
+    color:#9a9a9a;
+    text-decoration:line-through;
+    text-decoration-thickness:2px;
+    margin-bottom:2px;
+  }
   .plan ul{list-style:none; margin:0 0 24px; flex-grow:1;}
   .plan ul li{font-size:14px; padding:9px 0; border-top:1px dashed rgba(15,28,46,0.1); display:flex; gap:10px; align-items:flex-start; font-weight:400;}
   .plan ul li:first-child{border-top:none;}
@@ -284,7 +292,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="letterbox-top"></div>
 
-    <section class="hero">
+  <!-- HERO -->
+  <section class="hero">
     <div class="blueprint-grid"></div>
     <svg class="skyline-svg" viewBox="0 0 1100 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <g stroke="#6C8578" stroke-width="1" opacity="0.5">
@@ -327,7 +336,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-    <section class="vsl" id="vsl">
+  <!-- VSL -->
+  <section class="vsl" id="vsl">
     <div class="blueprint-grid"></div>
     <div class="wrap">
       <div class="section-head">
@@ -343,7 +353,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-    <section class="team" id="equipo">
+  <!-- QUÉ USO PARA GRABAR -->
+  <section class="team" id="equipo">
     <div class="wrap">
       <div class="team-card">
         <div class="team-copy">
@@ -365,7 +376,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="geo-divider"><span class="ln"></span><span class="sq"></span><span class="ln"></span></div>
   </div>
 
-    <section class="pricing" id="precios">
+  <!-- PACKS -->
+  <section class="pricing" id="precios">
     <div class="wrap">
       <div class="section-head" style="margin-left:0;">
         <span class="eyebrow">Planes de producción</span>
@@ -374,7 +386,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <div class="plans">
-                <div class="plan">
+        <!-- STANDARD -->
+        <div class="plan">
           <div class="plan-media">
             <svg viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
               <rect x="188" y="25" width="90" height="90" fill="none" stroke="#6C8578" stroke-width="1.2" opacity="0.55"/>
@@ -399,7 +412,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="#agenda" class="cta-btn">Agendár Standard</a>
         </div>
 
-                <div class="plan featured">
+        <!-- PRO -->
+        <div class="plan featured">
           <div class="plan-media">
             <svg viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
               <circle cx="225" cy="70" r="46" fill="none" stroke="#6C8578" stroke-width="1.2" opacity="0.6"/>
@@ -414,7 +428,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="plan-eyebrow">Pack Pro</div>
             <h3>Contenido con estrategia</h3>
             <div class="desc">El equilibrio entre volumen y calidad para posicionarte como referente del rubro, no solo estar presente.</div>
-            <div class="price">$500.000</div>
+            <div class="price-old">$500.000</div>
+            <div class="price">$400.000</div>
             <ul>
               <li><span class="chk">✓</span> 5 videos editados</li>
               <li><span class="chk">✓</span> 25 fotos HDR</li>
@@ -426,7 +441,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="#agenda" class="cta-btn">Agendár Pro</a>
         </div>
 
-                <div class="plan">
+        <!-- PREMIUM -->
+        <div class="plan">
           <div class="plan-media">
             <svg viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
               <polygon points="228,20 275,112 181,112" fill="none" stroke="#6C8578" stroke-width="1.2" opacity="0.55"/>
@@ -439,7 +455,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="plan-eyebrow">Pack Premium</div>
             <h3>Producción cinemática</h3>
             <div class="desc">Para estudios, desarrollos o alojamientos que necesitan piezas de alta gama y volumen constante.</div>
-            <div class="price">$900.000</div>
+            <div class="price-old">$900.000</div>
+            <div class="price">$720.000</div>
             <ul>
               <li><span class="chk">✓</span> 10 videos editados</li>
               <li><span class="chk">✓</span> 50 fotos HDR</li>
@@ -454,12 +471,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-    <section class="about" id="sobre-mi">
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi">
     <div class="wrap">
       <div class="about-card">
         <div class="about-copy">
           <span class="eyebrow">La persona detrás de la cámara</span>
-        <h2>Sobre mí</h2>
+          <h2>Sobre mí</h2>
           <p>Soy Maxi, filmmaker y editor especializado en real estate, hotelería y marca personal. Fusiono estética cinematográfica y diseño sonoro para que cada espacio se sienta antes de visitarlo.</p>
           <a href="https://www.maxinovavisuals.com/" target="_blank" rel="noopener" class="cta-btn">Visitar mi sitio</a>
         </div>
@@ -480,7 +498,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="geo-divider"><span class="ln"></span><span class="sq"></span><span class="ln"></span></div>
   </div>
 
-    <section class="closing" id="agenda">
+  <!-- CTA / CALENDLY -->
+  <section class="closing" id="agenda">
     <div class="blueprint-grid"></div>
     <div class="wrap">
       <span class="eyebrow">Último paso</span>
@@ -498,7 +517,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-    <section class="faq" id="faq">
+  <!-- FAQ -->
+  <section class="faq" id="faq">
     <div class="wrap">
       <div class="section-head" style="margin-left:0;">
         <span class="eyebrow">Antes de agendar</span>
@@ -550,7 +570,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     © 2026 NOVAVISUALS — Contenido audiovisual para inmobiliarias, arquitectos y alojamientos.
   </footer>
 
-    <div class="sticky-cta">
+  <div class="sticky-cta">
     <a href="#agenda" class="cta-btn">Agendar llamada →</a>
   </div>
 
